@@ -21,6 +21,9 @@ title: "代表性论文"
 完整列表：<a href="   https://scholar.google.com.hk/citations?hl=zh-CN&user=8iHtFsIAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" >Google Scholar</a>(英文论文)，<a href="   https://au.cnki.net/author/personalInfo/000065937620?platform=kns-author" target="_blank">CNKI</a>(中文论文和专利)
 
 
+1. <span style="color: red">(CJC'25，中文CCF-A)</span> <a href="https://kns.cnki.net/kcms2/article/abstract?v=awjERuZtcvax179NE-U-2KIMAYVq-WllGLhv1HQK42tz4dF622x6g983IL2fzyS9wjueDPldxCwaMAe3dgZj4zR38AyP6G3pN5DZFyILA4whlONqZ-AMLUHL5Npd6sZPad6mjFycHG3g0Ly4ph0FgdBgycun1K6Az1RezEz43L0jkQBiqjt5CnZ1vYLORwQDTsXm13aTtVg=&uniplatform=NZKPT&language=CHS" target="_blank" class="paper-link">考虑模态缺失的社交媒体多模态虚假新闻检测研究</a> <br />
+   **张璐**,尹天祺,陈梦,朱海婷,何高峰. <span class="paper-source">计算机学报</span>, 2026.
+
 1. <span style="color: red">(IOTJ'26, JCR Q1)</span> <a href="https://doi.org/10.1109/JIOT.2026.3725735" target="_blank" class="paper-link">TAP-FL: A Two-Stage Adaptive Personalized Federated Learning Framework for Intrusion Detection</a> <br />
    Haiting Zhu, Yan Zhang, Minggang Wei, Gaofeng He, **Lu Zhang**<sup>✉</sup>. <span class="paper-source">IEEE Internet of Things Journal</span>, 2026.（通讯作者）
 
@@ -62,9 +65,6 @@ title: "代表性论文"
 
 1. <span style="color: red">(CJC'19, 中文CCF-A)</span> <a href="https://kns.cnki.net/kcms2/article/abstract?v=CB7PaufGGSfXI5Pf2JRmFQh3714D0PDoGqA_kt0lX673GdSghv4oyxsGM_xzZFJamPZGH5-EbaKEX7UNqH9d8HmZQu94HT5yPCZnqlSn6vYOJRAoLYJ529H5-G9wyO2B4pU3KIabwC7XRjId4-67o6815qaZSEwrC6NhfPacKtyQOOG1LCykeGtYGGmYfM_zBwCSU-Z7Pw0nQlIOliPJEA==&uniplatform=NZKPT&language=CHS" target="_blank" class="paper-link">关联规则推荐的高效分布式计算框架</a> <br />
     李昌盛, 伍之昂, **张璐**, 曹杰. <span class="paper-source">计算机学报</span>, 2019.
-
-1. <span style="color: red">(JOCS'18, JCR Q1)</span> <a href="https://doi.org/10.1016/j.jocs.2017.08.016" target="_blank" class="paper-link">A Pattern-Based Topic Detection and Analysis System on Chinese Tweets</a> <br />
-    **Lu Zhang**, Zhiang Wu, Zhan Bu, Ye Jiang, Jie Cao. <span class="paper-source">Journal of Computational Science</span>, 2018.
 
 1. <span style="color: red">(ICDM'15, CCF B)</span> <a href="https://doi.org/10.1109/ICDM.2015.73" target="_blank" class="paper-link">Spammers Detection from Product Reviews: A Hybrid Model</a> <br />
     Zhiang Wu, Youquan Wang, Yaqiong Wang, Junjie Wu, Jie Cao, **Lu Zhang**. <span class="paper-source">The 2015 IEEE International Conference on Data Mining (ICDM)</span>, 2015.
