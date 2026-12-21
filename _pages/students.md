@@ -265,6 +265,37 @@ title: "培养风格"
       </thead>
       <tbody>
         <tr>
+          <td>2026</td>
+          <td style="white-space: nowrap;">陈信<a href="mailto:2472603533@qq.com" class="email-link" title="联系陈信:17889987790@163.com">
+            <svg class="email-icon" viewBox="0 0 24 24">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            </a>
+          </td>
+          <td>欺诈检测</td>
+          <td>一等奖学金</td>
+        </tr>
+        <tr>
+          <td>2026</td>
+          <td style="white-space: nowrap;">李远兴<a href="mailto:2472603533@qq.com" class="email-link" title="联系李远兴:2017734149@qq.com">
+            <svg class="email-icon" viewBox="0 0 24 24">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            </a>
+          </td>
+          <td>视频伪造识别</td>
+        </tr>
+        <tr>
+          <td>2026</td>
+          <td style="white-space: nowrap;">戴闯<a href="mailto:2472603533@qq.com" class="email-link" title="联系戴闯:daichuang0521@163.com">
+            <svg class="email-icon" viewBox="0 0 24 24">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+            </svg>
+            </a>
+          </td>
+          <td>审计法规检索</td>
+        </tr>
+        <tr>
           <td>2025</td>
           <td style="white-space: nowrap;">陈梦<a href="mailto:2472603533@qq.com" class="email-link" title="联系陈梦:2472603533@qq.com">
             <svg class="email-icon" viewBox="0 0 24 24">
@@ -306,7 +337,7 @@ title: "培养风格"
             </a>
           </td>
           <td>基于大模型的虚假评论识别</td>
-          <td>2026江苏省研究生实践创新计划立项<br>2025中国大学生服务外包创新创业大赛，国家级三等奖</td>
+          <td>2026江苏省研究生实践创新计划立项<br>基于评论图语法树与双视图推理的虚假评论检测，计算机科学，北核<br>2025中国大学生服务外包创新创业大赛，国家级三等奖</td>
         </tr>
         <tr>
           <td>2024</td>
@@ -317,7 +348,7 @@ title: "培养风格"
             </a>
           </td>
           <td>基于RAG的审计发现结论生成</td>
-          <td>2026江苏省研究生实践创新计划立项<br>2025中国大学生服务外包创新创业大赛，国家级三等奖</td>
+          <td>国家奖学金，一等奖学金<br>2026江苏省研究生实践创新计划立项<br>基于检索增强语言模型的审计发现结论生成研究，数据分析与知识发现，CSSCI<br>2025中国大学生服务外包创新创业大赛，国家级三等奖</td>
         </tr>
         <tr>
           <td>2023</td>
@@ -328,7 +359,7 @@ title: "培养风格"
             </a>
           </td>
           <td>融合传播结构预测与深度语义理解的社交媒体谣言早期检测研究</td>
-          <td>Early Detection of Rumors based on Propagation Prediction in Social Media，论文，SCI二区<br>2025中国大学生服务外包创新创业大赛，国家级三等奖<br>毕业去向：光轮智能</td>
+          <td>Early Detection of Rumors based on Propagation Prediction in Social Media， Complex & Intelligent Systems， SCI二区<br>2025中国大学生服务外包创新创业大赛，国家级三等奖<br>毕业去向：光轮智能</td>
         </tr>
         <tr>
           <td>2023</td>
@@ -339,7 +370,7 @@ title: "培养风格"
             </a>
           </td>
           <td>考虑模态缺失的社交媒体多模态虚假新闻检测研究</td>
-          <td>考虑模态缺失的社交媒体多模态虚假新闻检测研究，论文，计算机学报（已录用）<br>2025中国大学生服务外包创新创业大赛，国家级三等奖<br>毕业去向：弋途科技</td>
+          <td>考虑模态缺失的社交媒体多模态虚假新闻检测研究，计算机学报，中文CCF-A<br>2025中国大学生服务外包创新创业大赛，国家级三等奖<br>毕业去向：弋途科技</td>
         </tr>
         <tr>
           <td>2023</td>
@@ -350,7 +381,7 @@ title: "培养风格"
             </a>
           </td>
           <td>基于提示微调与双层注意力的财务舞弊识别研究</td>
-          <td>2025江苏省研究生实践创新计划（已结项）<br>融合大模型提示学习与参数高效微调的财务舞弊识别框架，论文，北核<br>2025中国大学生服务外包创新创业大赛，国家级三等奖<br>毕业去向：三新供电</td>
+          <td>2025江苏省研究生实践创新计划（已结项）<br>融合大模型提示学习与参数高效微调的财务舞弊识别框架，计算机工程与应用，北核<br>2025中国大学生服务外包创新创业大赛，国家级三等奖<br>毕业去向：三新供电</td>
         </tr>
         <tr>
           <td>2022</td>
@@ -368,13 +399,13 @@ title: "培养风格"
           <td>2021</td>
           <td>吴海波</td>
           <td>基于深度学习的审计定性依据和审计建议推荐方法</td>
-          <td>Learning Problem-to-Suggestion Semantic Mapping for Audit Suggestions Recommendation in Government Audit Reports，论文，SCI一区，CCF B<br>毕业去向：会计师事务所</td>
+          <td>Learning Problem-to-Suggestion Semantic Mapping for Audit Suggestions Recommendation in Government Audit Reports， Information Sciences， SCI一区， CCF-B<br>毕业去向：会计师事务所</td>
         </tr>
         <tr>
           <td>2019</td>
           <td>许明铭</td>
           <td>基于异质数据融合学习的在线问答社区欺诈检测研究</td>
-          <td>Collusive Spam Detection from Chinese Community Question Answering Sites: A Collective Classification Framework，论文，SCI一区，CCF B<br>毕业去向：扬州网信办</td>
+          <td>Collusive Spam Detection from Chinese Community Question Answering Sites: A Collective Classification Framework， Information Sciences， SCI一区， CCF-B<br>毕业去向：扬州网信办</td>
         </tr>
       </tbody>
     </table>
