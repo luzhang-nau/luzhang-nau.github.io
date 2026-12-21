@@ -21,7 +21,7 @@ title: "代表性论文"
 完整列表：<a href="   https://scholar.google.com.hk/citations?hl=zh-CN&user=8iHtFsIAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" >Google Scholar</a>(英文论文)，<a href="   https://au.cnki.net/author/personalInfo/000065937620?platform=kns-author" target="_blank">CNKI</a>(中文论文和专利)
 
 
-1. <span style="color: red">(CJC'25，中文CCF-A)</span> <a href="https://kns.cnki.net/kcms2/article/abstract?v=awjERuZtcvax179NE-U-2KIMAYVq-WllGLhv1HQK42tz4dF622x6g983IL2fzyS9wjueDPldxCwaMAe3dgZj4zR38AyP6G3pN5DZFyILA4whlONqZ-AMLUHL5Npd6sZPad6mjFycHG3g0Ly4ph0FgdBgycun1K6Az1RezEz43L0jkQBiqjt5CnZ1vYLORwQDTsXm13aTtVg=&uniplatform=NZKPT&language=CHS" target="_blank" class="paper-link">考虑模态缺失的社交媒体多模态虚假新闻检测研究</a> <br />
+1. <span style="color: red">(CJC'26，中文CCF-A)</span> <a href="https://kns.cnki.net/kcms2/article/abstract?v=awjERuZtcvax179NE-U-2KIMAYVq-WllGLhv1HQK42tz4dF622x6g983IL2fzyS9wjueDPldxCwaMAe3dgZj4zR38AyP6G3pN5DZFyILA4whlONqZ-AMLUHL5Npd6sZPad6mjFycHG3g0Ly4ph0FgdBgycun1K6Az1RezEz43L0jkQBiqjt5CnZ1vYLORwQDTsXm13aTtVg=&uniplatform=NZKPT&language=CHS" target="_blank" class="paper-link">考虑模态缺失的社交媒体多模态虚假新闻检测研究</a> <br />
    **张璐**,尹天祺,陈梦,朱海婷,何高峰. <span class="paper-source">计算机学报</span>, 2026.
 
 1. <span style="color: red">(IOTJ'26, JCR Q1)</span> <a href="https://doi.org/10.1109/JIOT.2026.3725735" target="_blank" class="paper-link">TAP-FL: A Two-Stage Adaptive Personalized Federated Learning Framework for Intrusion Detection</a> <br />
