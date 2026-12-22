@@ -1,0 +1,12 @@
+{% assign groups = site.data.courses | group_by: 'level' %}
+{% for group in groups %}
+<hr class="course-rule{% unless forloop.first %} secondary{% endunless %}">
+<h2 id="{{ group.name }}课程">{{ group.name }}课程</h2>
+{% for course in group.items %}
+  {% unless forloop.first %}<hr>{% endunless %}
+  <p>课程名称：{{ course.name | escape }}</p>
+  <p>授课对象：{{ course.audience | escape }}</p>
+  <p>授课时间：{{ course.semester | escape }}</p>
+{% endfor %}
+{% endfor %}
+<hr class="course-rule last">

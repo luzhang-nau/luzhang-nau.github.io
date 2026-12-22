@@ -1,0 +1,10 @@
+---
+title: 网站地图
+permalink: /sitemap/
+---
+<ul>
+  <li><a href="{{ '/' | relative_url }}">个人简介</a></li>
+  {% for item in site.data.navigation.main %}
+  <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+  {% endfor %}
+</ul>

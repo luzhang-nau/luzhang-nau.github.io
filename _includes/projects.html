@@ -1,0 +1,6 @@
+<ol>
+  {% for project in site.data.projects %}
+  <li><p><span class="project-title">{{ project.title | escape }}</span>
+    {{ project.role | escape }}，{{ project.funding | escape }}，{% if project.number and project.number != empty %}{{ project.number }}，{% endif %}{{ project.period }}，{{ project.status | escape }}</p></li>
+  {% endfor %}
+</ol>

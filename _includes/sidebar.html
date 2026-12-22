@@ -1,25 +1,22 @@
-{% include base_path %}
-
-{% if page.author_profile or layout.author_profile or page.sidebar %}
-  <div class="sidebar sticky">
-  {% if page.author_profile or layout.author_profile %}{% include author-profile.html %}{% endif %}
-  {% if page.sidebar %}
-    {% for s in page.sidebar %}
-      {% if s.image %}
-        <img src=
-        {% if s.image contains "://" %}
-          "{{ s.image }}"
-        {% else %}
-          "{{ s.image | prepend: "/images/" | prepend: base_path }}"
-        {% endif %}
-        alt="{% if s.image_alt %}{{ s.image_alt }}{% endif %}">
-      {% endif %}
-      {% if s.title %}<h3>{{ s.title }}</h3>{% endif %}
-      {% if s.text %}{{ s.text | markdownify }}{% endif %}
-    {% endfor %}
-    {% if page.sidebar.nav %}
-      {% include nav_list nav=page.sidebar.nav %}
-    {% endif %}
-  {% endif %}
+{% assign profile = site.data.profile %}
+<aside class="sidebar sticky">
+  <div>
+    <div class="author__avatar">
+      <img src="{{ '/profile.png' | relative_url }}" alt="{{ profile.name | escape }}">
+    </div>
+    <div class="author__content">
+      <h3 class="author__name">{{ profile.name | escape }}</h3>
+      <p class="author__bio">{{ profile.bio | escape }}</p>
+    </div>
+    <div class="author__urls-wrapper">
+      <button type="button" class="btn btn--inverse" aria-controls="contacts" aria-expanded="false">Follow</button>
+      <ul id="contacts" class="author__urls social-icons">
+        <li class="author__desktop"><i class="fas location icon-pad-right" aria-hidden="true"></i>{{ profile.city | escape }}</li>
+        <li class="author__desktop"><i class="fas university icon-pad-right" aria-hidden="true"></i>{{ profile.university | escape }}</li>
+        <li><a href="mailto:{{ profile.email }}"><i class="fas envelope icon-pad-right" aria-hidden="true"></i>Email</a></li>
+        <li><a href="{{ profile.scholar | escape }}"><i class="ai ai-google-scholar ai-fw icon-pad-right" aria-hidden="true"></i>Google Scholar</a></li>
+        <li><a href="{{ profile.orcid | escape }}"><i class="ai ai-orcid ai-fw icon-pad-right" aria-hidden="true"></i>ORCID</a></li>
+      </ul>
+    </div>
   </div>
-{% endif %}
+</aside>

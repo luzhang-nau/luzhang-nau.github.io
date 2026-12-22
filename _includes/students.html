@@ -1,0 +1,43 @@
+{% assign levels = "graduates,undergraduates" | split: "," %}
+{% for level in levels %}
+  {% if level == "graduates" %}
+    {% assign title = "指导研究生情况" %}
+    {% assign headers = "入学年份,姓名,硕士论文（研究方向）,成果与荣誉" | split: "," %}
+  {% else %}
+    {% assign title = "指导本科生情况" %}
+    {% assign headers = "年份,姓名（团队）,成果,备注" | split: "," %}
+  {% endif %}
+  <section class="students-table-section">
+    <h2 class="table-title" id="{{ level }}">{{ title }}</h2>
+    <div class="table-container" tabindex="0" role="region" aria-labelledby="{{ level }}">
+      <table class="students-table {{ level }}" aria-labelledby="{{ level }}">
+        <colgroup><col class="year"><col class="names"><col class="topic"><col></colgroup>
+        <thead><tr>{% for heading in headers %}<th scope="col">{{ heading }}</th>{% endfor %}</tr></thead>
+        <tbody>
+          {% for person in site.data[level] %}
+          <tr>
+            <td>{{ person.year }}</td>
+            {% if level == "graduates" %}
+              <td class="student-name">{{ person.name | escape }}{% if person.email %}<a class="email-link" href="mailto:{{ person.email | escape }}" title="联系{{ person.name }}:{{ person.email | escape }}" aria-label="联系{{ person.name }}">{% include email.svg %}</a>{% endif %}</td>
+              <td>{{ person.research | escape }}</td>
+            {% else %}
+              <td>{% for name in person.members %}<span class="student-name">{{ name | escape }}{% unless forloop.last %}、{% endunless %}</span><wbr>{% endfor %}</td>
+            {% endif %}
+            <td>
+              {% if level == "undergraduates" %}
+                {% for item in person.achievements %}{{ item | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}
+              {% elsif person.achievements.size > 0 or person.destination %}
+              <ul>
+                {% for item in person.achievements %}<li>{{ item | escape }}</li>{% endfor %}
+                {% if person.destination %}<li>毕业去向：{{ person.destination | escape }}</li>{% endif %}
+              </ul>
+              {% endif %}
+            </td>
+            {% if level == "undergraduates" %}<td>{{ person.note | escape }}</td>{% endif %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+{% endfor %}

@@ -1,0 +1,62 @@
+.table-container { overflow-x: auto; }
+.students-table-section:last-child { padding-bottom: 60px; }
+
+.page__content .students-table {
+  width: 100%;
+  min-width: 760px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 15px;
+  color: #333;
+  .year { width: 11%; }
+  .names { width: 12%; }
+  .topic { width: 28%; }
+  &.undergraduates {
+    // 优先给团队名单和成果留出宽度，小屏在表格内滚动。
+    min-width: 900px;
+    .year { width: 66px; }
+    .names { width: 356px; }
+    .topic { width: 410px; }
+    th, td { padding-inline: 10px; }
+  }
+  th, td {
+    border: 1px solid #999;
+    padding: 12px 14px;
+    text-align: left;
+    vertical-align: middle;
+    text-wrap: pretty;
+    overflow-wrap: anywhere;
+  }
+  th {
+    font-weight: 600;
+    background-color: $rule;
+    white-space: nowrap;
+    color: #333;
+  }
+  tbody tr, td { background: white; }
+  td:first-child, th:first-child { text-align: center; }
+  .student-name { white-space: nowrap; }
+  ul {
+    margin: 0;
+    padding-left: 1.2em;
+    list-style: disc;
+  }
+  li { margin: 0; line-height: 1.6; }
+  li + li { margin-top: .3em; }
+  @media (max-width: $compact) {
+    font-size: 14px;
+    th, td { padding: 10px; }
+  }
+}
+.page__content .email-link {
+  display: inline-block;
+  margin-left: 4px;
+  vertical-align: middle;
+  color: #999;
+  line-height: 1;
+  &:hover, &:focus { color: #3498db; }
+}
+.email-icon { width: 16px; height: 16px; fill: currentColor; }
+@media (max-width: $compact) {
+  .concept-card { padding: 25px 20px; }
+}

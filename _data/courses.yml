@@ -1,0 +1,14 @@
+- level: "本科生"
+  name: "Python编程基础"
+  audience: "人工智能专业本科生"
+  semester: "春学期"
+
+- level: "本科生"
+  name: "Python高级编程"
+  audience: "人工智能专业本科生、数据科学与大数据技术本科生"
+  semester: "秋学期"
+
+- level: "研究生"
+  name: "高级数据库技术"
+  audience: "计算机技术专业硕士生"
+  semester: "春学期"

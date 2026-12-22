@@ -1,0 +1,15 @@
+<div class="publications">
+  <p>完整列表：<a href="{{ site.data.profile.scholar | escape }}&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar</a>(英文论文)，<a href="{{ site.data.profile.cnki | escape }}" target="_blank" rel="noopener">CNKI</a>(中文论文和专利)</p>
+  <ol>
+    {% for paper in site.data.publications %}
+      {% assign mark = '' %}
+      {% if paper.corresponding %}{% assign mark = '<sup>✉</sup>' %}{% endif %}
+      {% assign zh = '<strong>张璐</strong>' | append: mark %}
+      {% assign en = '<strong>Lu Zhang</strong>' | append: mark %}
+      <li><p><span class="accent">({{ paper.label | escape }})</span>
+        <a class="paper-link" href="{{ paper.url | escape }}" target="_blank" rel="noopener">{{ paper.title | escape }}</a> <br>
+        {{ paper.authors | escape | replace: '张璐', zh | replace: 'Lu Zhang', en }}.
+        <span class="paper-source">{{ paper.journal | escape }}</span>, {{ paper.year }}.{% if paper.corresponding %}{% if paper.award %} {% endif %}（通讯作者）{% endif %}{% if paper.award %} <span class="accent">({{ paper.award | escape }})</span>{% endif %}</p></li>
+    {% endfor %}
+  </ol>
+</div>

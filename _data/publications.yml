@@ -1,0 +1,144 @@
+- year: 2026
+  label: "CJC’26，中文CCF-A"
+  title: "考虑模态缺失的社交媒体多模态虚假新闻检测研究"
+  url: "https://kns.cnki.net/kcms2/article/abstract?v=awjERuZtcvax179NE-U-2KIMAYVq-WllGLhv1HQK42tz4dF622x6g983IL2fzyS9wjueDPldxCwaMAe3dgZj4zR38AyP6G3pN5DZFyILA4whlONqZ-AMLUHL5Npd6sZPad6mjFycHG3g0Ly4ph0FgdBgycun1K6Az1RezEz43L0jkQBiqjt5CnZ1vYLORwQDTsXm13aTtVg=&uniplatform=NZKPT&language=CHS"
+  authors: "张璐, 尹天祺, 陈梦, 朱海婷, 何高峰"
+  journal: "计算机学报"
+
+- year: 2026
+  label: "IOTJ’26, JCR Q1"
+  title: "TAP-FL: A Two-Stage Adaptive Personalized Federated Learning Framework for Intrusion Detection"
+  url: "https://doi.org/10.1109/JIOT.2026.3725735"
+  authors: "Haiting Zhu, Yan Zhang, Minggang Wei, Gaofeng He, Lu Zhang"
+  journal: "IEEE Internet of Things Journal"
+  corresponding: true
+
+- year: 2026
+  label: "INS’26, JCR Q1, CCF B"
+  title: "Learning Problem-to-Suggestion Semantic Mapping for Audit Suggestions Recommendation in Government Audit Reports"
+  url: "https://doi.org/10.1016/j.ins.2025.122947"
+  authors: "Lu Zhang, Haibo Wu, Min Liu, Haiting Zhu, Gaofeng He"
+  journal: "Information Sciences"
+
+- year: 2026
+  label: "CAIS’26, JCR Q2"
+  title: "Early Detection of Rumors based on Propagation Prediction in Social Media"
+  url: "https://doi.org/10.1007/s40747-025-02140-z"
+  authors: "Lu Zhang, Yuguang Chen, Xi Luo, Haiting Zhu, Gaofeng He"
+  journal: "Complex & Intelligent Systems"
+
+- year: 2026
+  label: "TST’26, JCR Q1"
+  title: "ACSD: An Attributed Heterogeneous Information Network based Spammer Detection Model for Community Question Answering"
+  url: "https://doi.org/10.26599/TST.2024.9010169"
+  authors: "Lu Zhang, Changjian Fang, Haiting Zhu, Gaofeng He, Yang Wang, Mingwei Tang, Zhan Bu"
+  journal: "Tsinghua Science and Technology"
+
+- year: 2025
+  label: "CJC’25，中文CCF-A"
+  title: "基于异步个性化联邦学习的DDoS攻击检测与缓解"
+  url: "https://kns.cnki.net/kcms2/article/abstract?v=CB7PaufGGScEgqBRqXl6LmKpA6rwKr7qQrRDrFCVxNwwa25iJ-WA8RqVPIg7gs0x1v4fcXRwpVjKZE1iT2UpG5BztnShyjmDowod9o-7NNoQaI_Cg8dOwuq8l1FBd2JpCTvZ7tU5gW_VI7f-UxUraOSkAKYjK1ufX6tKxq4Y9ijkKt1Qewm5SPQqc26tktj4uo4qk6Of3WZC4KJRyZCSBw==&uniplatform=NZKPT&language=CHS"
+  authors: "朱海婷, 魏明岗, 刘丰宁, 何高峰, 张璐"
+  journal: "计算机学报"
+  corresponding: true
+
+- year: 2025
+  label: "IOTJ’25, JCR Q1"
+  title: "Multidevice Collaborative Authentication for Internet of Things"
+  url: "https://doi.org/10.1109/JIOT.2025.3563530"
+  authors: "Gaofeng He, Tianyi He, Renhong Chen, Bingfeng Xu, Haiting Zhu, Lu Zhang, Naixuan Guo"
+  journal: "IEEE Internet of Things Journal"
+
+- year: 2024
+  label: "INS’24, JCR Q1, CCF B"
+  title: "Collusive Spam Detection from Chinese Community Question Answering Sites: A Collective Classification Framework"
+  url: "https://doi.org/10.1016/j.ins.2024.120379"
+  authors: "Lu Zhang, Mingming Xu, Zhan Bu, Gaofeng He, Haiting Zhu, Changjian Fang"
+  journal: "Information Sciences"
+
+- year: 2024
+  label: "CBD’24"
+  title: "Enhancing GNN-based CQA Spam Detection: Question-Answer-Pair Perspective with Supervised Neighbor Selection"
+  url: "https://doi.org/10.1109/CBD65573.2024.00016"
+  authors: "Chenyang Wei, Xi Luo, Lu Zhang, Gaofeng He, Haiting Zhu"
+  journal: "The 2024 Twelfth International Conference on Advanced Cloud and Big Data (CBD)"
+  corresponding: true
+  award: "Best Student Paper Award"
+
+- year: 2024
+  label: "TIE’24, JCR Q1"
+  title: "Electrical Fault Diagnosis From Text Data: A Supervised Sentence Embedding Combined With Imbalanced Classification"
+  url: "https://doi.org/10.1109/TIE.2023.3269463"
+  authors: "Xiao Jing, Zhiang Wu, Lu Zhang, Zhe Li, Dejun Mu"
+  journal: "IEEE Transactions on Industrial Electronics"
+
+- year: 2022
+  label: "TSMC’22, JCR Q1"
+  title: "Community Detection via Local Learning Based on Generalized Metric with Neighboring Regularization"
+  url: "https://doi.org/10.1109/TSMC.2020.3003019"
+  authors: "Guangliang Gao, Zhiang Wu, Lu Zhang, Jie Cao, Xinzhe Qi"
+  journal: "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+
+- year: 2020
+  label: "ESWA’20, JCR Q1"
+  title: "Personalized Itinerary Recommendation: Deep and Collaborative Learning with Textual Information"
+  url: "https://doi.org/10.1016/j.eswa.2019.113070"
+  authors: "Lei Chen, Lu Zhang, Shanshan Cao, Zhiang Wu, Jie Cao"
+  journal: "Expert Systems with Applications"
+  corresponding: true
+
+- year: 2020
+  label: "TCYB’20, JCR Q1, CCF B"
+  title: "hPSD: A Hybrid PU-Learning-Based Spammer Detection Model for Product Reviews"
+  url: "https://doi.org/10.1109/TCYB.2018.2877161"
+  authors: "Zhiang Wu, Jie Cao, Yaqiong Wang, Youquan Wang, Lu Zhang, Junjie Wu"
+  journal: "IEEE Transactions on Cybernetics"
+
+- year: 2020
+  label: "TCC’20, JCR Q1"
+  title: "Efficiently Translating Complex SQL Query to MapReduce Jobflow on Cloud"
+  url: "https://doi.org/10.1109/TCC.2017.2700842"
+  authors: "Zhiang Wu, Aibo Song, Jie Cao, Junzhou Luo, Lu Zhang"
+  journal: "IEEE Transactions on Cloud Computing"
+
+- year: 2019
+  label: "CJC’19, 中文CCF-A"
+  title: "关联规则推荐的高效分布式计算框架"
+  url: "https://kns.cnki.net/kcms2/article/abstract?v=CB7PaufGGSfXI5Pf2JRmFQh3714D0PDoGqA_kt0lX673GdSghv4oyxsGM_xzZFJamPZGH5-EbaKEX7UNqH9d8HmZQu94HT5yPCZnqlSn6vYOJRAoLYJ529H5-G9wyO2B4pU3KIabwC7XRjId4-67o6815qaZSEwrC6NhfPacKtyQOOG1LCykeGtYGGmYfM_zBwCSU-Z7Pw0nQlIOliPJEA==&uniplatform=NZKPT&language=CHS"
+  authors: "李昌盛, 伍之昂, 张璐, 曹杰"
+  journal: "计算机学报"
+
+- year: 2015
+  label: "ICDM’15, CCF B"
+  title: "Spammers Detection from Product Reviews: A Hybrid Model"
+  url: "https://doi.org/10.1109/ICDM.2015.73"
+  authors: "Zhiang Wu, Youquan Wang, Yaqiong Wang, Junjie Wu, Jie Cao, Lu Zhang"
+  journal: "The 2015 IEEE International Conference on Data Mining (ICDM)"
+
+- year: 2014
+  label: "CJC’14, 中文CCF-A"
+  title: "洋葱路由追踪技术中时间特征的建模与分析"
+  url: "https://kns.cnki.net/kcms2/article/abstract?v=CB7PaufGGSdcyUCvmX_69ynbhg2PAB9IUuH0WBzS-rkPiHO69wbkGcMY5P9DQu3Su7CNHUEDhzJYSHhjedFqJR_Gk6CtX4T2p5rCTLIXXPnZb_XD-LMHf2UW2WIzCDliznXWLDenfJgCKX3EI15uPmldYFens5416w5lE7Tt_nZ9bpAsYjV3N6FPvK5Pr_k3PShdxHQVAWE=&uniplatform=NZKPT&language=CHS"
+  authors: "何高峰, 杨明, 罗军舟, 张璐, 马媛媛"
+  journal: "计算机学报"
+
+- year: 2013
+  label: "JOS’13, 中文CCF-A"
+  title: "Tor匿名通信流量在线识别方法"
+  url: "https://kns.cnki.net/kcms2/article/abstract?v=CB7PaufGGSd2KVx0RY-9OsEduVvFLppk0cDCWwFHms3N4iiCBdy6bepsyWI5IjzFfF-VeE4dUviWtCgXaCrEpYgIEoyhZCGQODdvVDyqoplagcTzEft17BEzmXDfFxj495DQBnbjATiBugpIBDoYjZfdHOb2UGQLnaTXtxwif8MaRWoAIsPFq8Z75AHvAIgJAvzOlLkXdIg=&uniplatform=NZKPT&language=CHS"
+  authors: "何高峰, 杨明, 罗军舟, 张璐"
+  journal: "软件学报"
+
+- year: 2011
+  label: "JOS’11, 中文CCF-A"
+  title: "基于时隙质心流水印的匿名通信追踪技术"
+  url: "https://kns.cnki.net/kcms2/article/abstract?v=CB7PaufGGSfdzKO0aZYyMHniz1sz_a-48DwPDZv3RK3vy9ZU_Gf_iI8Z9rRDmM9jxf7KrCYonWvwwEaoR78pICyukCAxTi9EnOcE6Ufw1IqKBG2SRH8Pw6aUYBUmr0Jy55I-oEOKwmEt0EIjjZAw8GKnYv5IKLhOewO5coAftlI5cnZ06Hj0DkgVLO1O76ycAjpyw--eq-4=&uniplatform=NZKPT&language=CHS"
+  authors: "张璐, 罗军舟, 杨明, 何高峰"
+  journal: "软件学报"
+
+- year: 2011
+  label: "JCRD’11, 中文CCF-A"
+  title: "包间隔流关联技术中的同步问题研究"
+  url: "https://kns.cnki.net/kcms2/article/abstract?v=CB7PaufGGSeTRIVHzctdv0J7A53Eylqx-OX15jomO1QtK7fNAxsuPRcIWNrIBg8zOQGyGnkpCj9Qt5XqBIEJzCFxstRwA96-aiIY6hGqg_X96GCvXx4nJnYU3AFz4knCwydjJWjJlo0eIWUNuEcp12-XTMrHC0YDFN-xcbR2t9_0NUu4ylWfY0tVDC1hOu5psDL1NDC_OfQ=&uniplatform=NZKPT&language=CHS"
+  authors: "张璐, 罗军舟, 杨明, 何高峰"
+  journal: "计算机研究与发展"

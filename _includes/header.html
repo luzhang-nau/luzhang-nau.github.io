@@ -1,0 +1,20 @@
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="网站导航">
+        <button type="button" aria-label="更多栏目" aria-controls="more" aria-expanded="false"><span class="navicon"></span></button>
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist{% if page.url == '/' %} selected{% endif %}">
+            <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+          </li>
+          {% for item in site.data.navigation.main %}
+          <li class="masthead__menu-item{% if page.url == item.url %} selected{% endif %}">
+            <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        <ul id="more" class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>

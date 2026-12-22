@@ -1,0 +1,68 @@
+body { padding-bottom: 0; }
+html { scroll-padding-top: 70px; }
+#site-nav button:focus-visible { outline: 2px solid $blue; }
+.author__urls.open { display: block; }
+.profile-container, .section-container, .students-table-section {
+  width: $content-width;
+  margin: 0 auto;
+  @media (max-width: $compact) { width: calc(100vw - 40px); }
+}
+.profile-container {
+  font-family: "Microsoft Yahei", Arial, sans-serif;
+  color: #333;
+  line-height: 1.8;
+}
+.section-title {
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+  margin: 30px 0 15px;
+
+}
+.team { color: $blue; }
+.accent, .new-label { color: red; }
+.new-label {
+  background: yellow;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: .9em;
+}
+.more-info-links {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+.publications { padding-top: 10px; }
+.page__content .paper-link {
+  color: blue;
+  text-decoration: none;
+  &:hover { text-decoration: underline; }
+}
+.project-title {
+  display: block;
+  margin-bottom: 1.5px;
+  color: blue;
+}
+.course-rule {
+  border: none;
+  border-top: 1px solid #ccc;
+  &.secondary { border-color: #eee; }
+  &.last { margin: 0 0 20px; }
+}
+@media (min-width: 925px) and (max-width: 1250px) {
+  .profile-container, .section-container, .students-table-section {
+    max-width: calc(100vw - 310px);
+  }
+}
+
+.page .page__inner-wrap { padding-bottom: 1.5em; }
+#site-nav .masthead__menu-item {
+  margin-right: 5px;
+  a {
+    padding-left: 15px;
+    padding-right: 15px;
+    white-space: nowrap;
+  }
+}

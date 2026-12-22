@@ -1,0 +1,13 @@
+# 首页信息更新时间，内容更新时手动填写，格式为 YYYY-MM-DD。
+last_updated: "2026-08-30"
+
+name: "张璐（Lu Zhang）"
+bio: "博士，南京审计大学计算机学院副教授，硕士生导师。研究方向：网络与信息安全、大模型与智能审计"
+city: "中国，南京"
+university: "南京审计大学"
+address: "江苏省南京市浦口区雨山西路86号 211815"
+office: "南京审计大学浦口校区 致明楼220室"
+email: "luzhang@nau.edu.cn"
+scholar: "https://scholar.google.com.hk/citations?hl=zh-CN&user=8iHtFsIAAAAJ"
+orcid: "https://orcid.org/0000-0002-0385-2327"
+cnki: "https://au.cnki.net/author/personalInfo/000065937620?platform=kns-author"
