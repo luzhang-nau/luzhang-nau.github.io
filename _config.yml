@@ -9,7 +9,7 @@ baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "luzhang-nau/luzhang-nau.github.io"
 
 # 主题
-remote_theme: academicpages/academicpages.github.io
+remote_theme: academicpages/academicpages.github.io@v0.8.4
 
 author:
   # Biographic information
