@@ -14,7 +14,7 @@
   corresponding: true
 
 - year: 2026
-  label: "INS’26, JCR Q1, CCF B"
+  label: "INS’26, JCR Q1, CCF-B"
   title: "Learning Problem-to-Suggestion Semantic Mapping for Audit Suggestions Recommendation in Government Audit Reports"
   url: "https://doi.org/10.1016/j.ins.2025.122947"
   authors: "Lu Zhang, Haibo Wu, Min Liu, Haiting Zhu, Gaofeng He"
@@ -31,7 +31,7 @@
   label: "TST’26, JCR Q1"
   title: "ACSD: An Attributed Heterogeneous Information Network based Spammer Detection Model for Community Question Answering"
   url: "https://doi.org/10.26599/TST.2024.9010169"
-  authors: "Lu Zhang, Changjian Fang, Haiting Zhu, Gaofeng He, Yang Wang, Mingwei Tang, Zhan Bu"
+  authors: "Lu Zhang, Changjian Fang, Haiting Zhu, Gaofeng He, Yuan Wang, Mingwei Tang, Zhan Bu"
   journal: "Tsinghua Science and Technology"
 
 - year: 2025
@@ -50,7 +50,7 @@
   journal: "IEEE Internet of Things Journal"
 
 - year: 2024
-  label: "INS’24, JCR Q1, CCF B"
+  label: "INS’24, JCR Q1, CCF-B"
   title: "Collusive Spam Detection from Chinese Community Question Answering Sites: A Collective Classification Framework"
   url: "https://doi.org/10.1016/j.ins.2024.120379"
   authors: "Lu Zhang, Mingming Xu, Zhan Bu, Gaofeng He, Haiting Zhu, Changjian Fang"
@@ -88,7 +88,7 @@
   corresponding: true
 
 - year: 2020
-  label: "TCYB’20, JCR Q1, CCF B"
+  label: "TCYB’20, JCR Q1, CCF-B"
   title: "hPSD: A Hybrid PU-Learning-Based Spammer Detection Model for Product Reviews"
   url: "https://doi.org/10.1109/TCYB.2018.2877161"
   authors: "Zhiang Wu, Jie Cao, Yaqiong Wang, Youquan Wang, Lu Zhang, Junjie Wu"
@@ -109,7 +109,7 @@
   journal: "计算机学报"
 
 - year: 2015
-  label: "ICDM’15, CCF B"
+  label: "ICDM’15, CCF-B"
   title: "Spammers Detection from Product Reviews: A Hybrid Model"
   url: "https://doi.org/10.1109/ICDM.2015.73"
   authors: "Zhiang Wu, Youquan Wang, Yaqiong Wang, Junjie Wu, Jie Cao, Lu Zhang"
