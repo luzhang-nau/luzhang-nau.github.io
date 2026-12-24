@@ -2,7 +2,7 @@
 {% for level in levels %}
   {% if level == "graduates" %}
     {% assign title = "指导研究生情况" %}
-    {% assign headers = "入学年份,姓名,硕士论文（研究方向）,成果与荣誉" | split: "," %}
+    {% assign headers = "入学年份,姓名,硕士论文（研究方向）,成果、荣誉及毕业去向" | split: "," %}
   {% else %}
     {% assign title = "指导学生实践创新与学科竞赛情况" %}
     {% assign headers = "年份,姓名（团队）,成果,备注" | split: "," %}
