@@ -42,7 +42,7 @@
   research: "基于大模型的虚假评论识别"
   achievements:
     - "2026江苏省研究生实践创新计划立项"
-    - "基于评论图语法树与双视图推理的虚假评论检测，计算机科学，北核"
+    - "基于评论图语法树与双视图推理的虚假评论检测，计算机科学，论文（CSCD，北大核心）"
     - "2025中国大学生服务外包创新创业大赛，国家级三等奖"
 
 - year: "2024"
@@ -52,7 +52,7 @@
   achievements:
     - "国家奖学金，一等奖学金"
     - "2026江苏省研究生实践创新计划立项"
-    - "基于检索增强语言模型的审计发现结论生成研究，数据分析与知识发现，CSSCI"
+    - "基于检索增强语言模型的审计发现结论生成研究，数据分析与知识发现，论文（CSSCI）"
     - "2025中国大学生服务外包创新创业大赛，国家级三等奖"
 
 - year: "2023"
@@ -60,7 +60,7 @@
   email: "792424327@qq.com"
   research: "融合传播结构预测与深度语义理解的社交媒体谣言早期检测研究"
   achievements:
-    - "Early Detection of Rumors based on Propagation Prediction in Social Media， Complex & Intelligent Systems， SCI二区"
+    - "Early Detection of Rumors based on Propagation Prediction in Social Media, Complex & Intelligent Systems, 论文（SCI二区）"
     - "2025中国大学生服务外包创新创业大赛，国家级三等奖"
   destination: "光轮智能"
 
@@ -69,7 +69,7 @@
   email: "1143330345@qq.com"
   research: "考虑模态缺失的社交媒体多模态虚假新闻检测研究"
   achievements:
-    - "考虑模态缺失的社交媒体多模态虚假新闻检测研究，计算机学报，中文CCF-A"
+    - "考虑模态缺失的社交媒体多模态虚假新闻检测研究，计算机学报，论文（中文CCF-A）"
     - "2025中国大学生服务外包创新创业大赛，国家级三等奖"
   destination: "弋途科技"
 
@@ -79,7 +79,7 @@
   research: "基于提示微调与双层注意力的财务舞弊识别研究"
   achievements:
     - "2025江苏省研究生实践创新计划（已结项）"
-    - "融合大模型提示学习与参数高效微调的财务舞弊识别框架，计算机工程与应用，北核"
+    - "融合大模型提示学习与参数高效微调的财务舞弊识别框架，计算机工程与应用，论文（EI，北大核心）"
     - "2025中国大学生服务外包创新创业大赛，国家级三等奖"
   destination: "三新供电"
 
@@ -87,7 +87,7 @@
   name: "魏晨阳"
   research: "基于异构信息网络的问答社区欺诈信息检测方法研究"
   achievements:
-    - "Enhancing GNN-based CQA Spam Detection: Question-Answer-Pair Perspective with Supervised Neighbor Selection, CBD 2024 Best Student Paper Award"
+    - "Enhancing GNN-based CQA Spam Detection: Question-Answer-Pair Perspective with Supervised Neighbor Selection, CBD 2024, 论文 （Best Student Paper Award）"
   destination: "九江国泰"
 
 - year: "2022"
@@ -101,12 +101,12 @@
   name: "吴海波"
   research: "基于深度学习的审计定性依据和审计建议推荐方法"
   achievements:
-    - "Learning Problem-to-Suggestion Semantic Mapping for Audit Suggestions Recommendation in Government Audit Reports， Information Sciences， SCI一区， CCF-B"
+    - "Learning Problem-to-Suggestion Semantic Mapping for Audit Suggestions Recommendation in Government Audit Reports, Information Sciences, 论文（ SCI一区， CCF-B）"
   destination: "会计师事务所"
 
 - year: "2019"
   name: "许明铭"
   research: "基于异质数据融合学习的在线问答社区欺诈检测研究"
   achievements:
-    - "Collusive Spam Detection from Chinese Community Question Answering Sites: A Collective Classification Framework， Information Sciences， SCI一区， CCF-B"
+    - "Collusive Spam Detection from Chinese Community Question Answering Sites: A Collective Classification Framework, Information Sciences, 论文（ SCI一区， CCF-B）"
   destination: "扬州网信办"
