@@ -1,39 +1,41 @@
-{% assign levels = "graduates,undergraduates" | split: "," %}
-{% for level in levels %}
-  {% if level == "graduates" %}
+{% assign sections = "graduate_students,innovation_and_competitions" | split: "," %}
+{% for section in sections %}
+  {% if section == "graduate_students" %}
     {% assign title = "指导研究生情况" %}
     {% assign headers = "入学年份,姓名,硕士论文（研究方向）,成果、荣誉及毕业去向" | split: "," %}
   {% else %}
     {% assign title = "指导学生实践创新与学科竞赛情况" %}
     {% assign headers = "年份,姓名（团队）,成果,备注" | split: "," %}
   {% endif %}
+  {% assign section_id = section | replace: "_", "-" %}
   <section class="students-table-section">
-    <h2 class="table-title" id="{{ level }}">{{ title }}</h2>
-    <div class="table-container" tabindex="0" role="region" aria-labelledby="{{ level }}">
-      <table class="students-table {{ level }}" aria-labelledby="{{ level }}">
-        <colgroup><col class="year"><col class="names"><col class="topic"><col></colgroup>
+    <span id="{% if section == 'graduate_students' %}graduates{% else %}undergraduates{% endif %}" aria-hidden="true"></span>
+    <h2 class="table-title" id="{{ section_id }}">{{ title }}</h2>
+    <div class="table-container" tabindex="0" role="region" aria-labelledby="{{ section_id }}">
+      <table class="students-table {{ section_id }}" aria-labelledby="{{ section_id }}">
+        <colgroup><col class="year"><col class="names"><col class="{% if section == 'graduate_students' %}research{% else %}achievements{% endif %}"><col></colgroup>
         <thead><tr>{% for heading in headers %}<th scope="col">{{ heading }}</th>{% endfor %}</tr></thead>
         <tbody>
-          {% for person in site.data[level] %}
+          {% for record in site.data[section] %}
           <tr>
-            <td>{{ person.year }}</td>
-            {% if level == "graduates" %}
-              <td class="student-name">{{ person.name | escape }}{% if person.email %}<a class="email-link" href="mailto:{{ person.email | escape }}" title="联系{{ person.name }}:{{ person.email | escape }}" aria-label="联系{{ person.name }}">{% include email.svg %}</a>{% endif %}</td>
-              <td>{{ person.research | escape }}</td>
+            <td>{{ record.year }}</td>
+            {% if section == "graduate_students" %}
+              <td class="student-name">{{ record.name | escape }}{% if record.email %}<a class="email-link" href="mailto:{{ record.email | escape }}" title="联系{{ record.name }}:{{ record.email | escape }}" aria-label="联系{{ record.name }}">{% include email.svg %}</a>{% endif %}</td>
+              <td>{{ record.research | escape }}</td>
             {% else %}
-              <td>{% for name in person.members %}<span class="student-name">{{ name | escape }}{% unless forloop.last %}、{% endunless %}</span><wbr>{% endfor %}</td>
+              <td>{% for name in record.members %}<span class="student-name">{{ name | escape }}{% unless forloop.last %}、{% endunless %}</span><wbr>{% endfor %}</td>
             {% endif %}
             <td>
-              {% if level == "undergraduates" %}
-                {% for item in person.achievements %}{{ item | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}
-              {% elsif person.achievements.size > 0 or person.destination %}
+              {% if section == "innovation_and_competitions" %}
+                {% for item in record.achievements %}{{ item | escape }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}
+              {% elsif record.achievements.size > 0 or record.destination %}
               <ul>
-                {% for item in person.achievements %}<li>{{ item | escape }}</li>{% endfor %}
-                {% if person.destination %}<li>毕业去向：{{ person.destination | escape }}</li>{% endif %}
+                {% for item in record.achievements %}<li>{{ item | escape }}</li>{% endfor %}
+                {% if record.destination %}<li>毕业去向：{{ record.destination | escape }}</li>{% endif %}
               </ul>
               {% endif %}
             </td>
-            {% if level == "undergraduates" %}<td>{{ person.note | escape }}</td>{% endif %}
+            {% if section == "innovation_and_competitions" %}<td>{{ record.note | escape }}</td>{% endif %}
           </tr>
           {% endfor %}
         </tbody>

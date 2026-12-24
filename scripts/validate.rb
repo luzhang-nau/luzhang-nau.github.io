@@ -6,8 +6,8 @@ require 'uri'
 fields = {
   'publications' => %w[year label title url authors journal],
   'projects' => %w[title role funding period status],
-  'graduates' => %w[year name research],
-  'undergraduates' => %w[year members],
+  'graduate_students' => %w[year name research],
+  'innovation_and_competitions' => %w[year members],
   'courses' => %w[level name audience semester],
   'news' => %w[content]
 }

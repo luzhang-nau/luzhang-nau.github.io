@@ -10,13 +10,13 @@
   color: #333;
   .year { width: 11%; }
   .names { width: 12%; }
-  .topic { width: 28%; }
-  &.undergraduates {
+  .research { width: 28%; }
+  &.innovation-and-competitions {
     // 优先给团队名单和成果留出宽度，小屏在表格内滚动。
     min-width: 900px;
     .year { width: 66px; }
     .names { width: 356px; }
-    .topic { width: 410px; }
+    .achievements { width: 410px; }
     th, td { padding-inline: 10px; }
   }
   th, td {

@@ -4,6 +4,8 @@
 
 日常操作请读 [网站维护手册](docs/网站维护手册.md)，模板与构建说明见 [技术架构说明](docs/技术架构说明.md)。
 
+指导学生页按内容分类。研究生信息维护在 `_data/graduate_students.yml`，实践创新与学科竞赛记录维护在 `_data/innovation_and_competitions.yml`。仅更新数据时无需改动文档。
+
 ## Windows 本地预览
 
 在项目根目录运行 `./scripts/preview.ps1`，完成数据检查、构建和站内资源检查后会打开离线首页。只检查数据可运行 `./scripts/check.ps1`。
