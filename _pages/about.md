@@ -53,4 +53,4 @@ redirect_from:
 
 </div>
 
-*更新时间：{{ site.data.profile.last_updated | date: "%Y年%-m月%-d日" }}*
+*数据更新至：{{ site.data.profile.last_updated | date: "%Y年%-m月%-d日" }}*
